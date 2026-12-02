@@ -13,7 +13,6 @@
     ./features/desktop/applications.nix
     ./features/desktop/cosmic.nix
     ./features/desktop/fonts.nix
-    ./features/desktop/gnome.nix
     ./features/development.nix
     ./features/disks-filesystems.nix
     ./features/editor.nix

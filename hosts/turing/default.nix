@@ -24,9 +24,7 @@
       audio.enable = true;
       applications.enable = true;
       cosmic.enable = true;
-      gnome.enable = true;
       fonts.enable = true;
-      greeter = "cosmic-greeter";
     };
 
     android-studio.enable = true;
