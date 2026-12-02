@@ -26,6 +26,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    cosmic-ext-nightlight = {
+      url = "github:cosmic-nightlight/cosmic-ext-nightlight/v0.7.0";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     epicycle.url = "github:nicolasdumitru/epicycle";
     bip39gen.url = "github:nicolasdumitru/bip39gen";
   };

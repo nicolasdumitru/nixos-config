@@ -19,6 +19,27 @@
         "type": "github"
       }
     },
+    "cosmic-ext-nightlight": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795935316,
+        "narHash": "sha256-nx7/2t92/YYaTbOB6X3zZRUhft7mtIE+LxXmEbsK6ak=",
+        "owner": "cosmic-nightlight",
+        "repo": "cosmic-ext-nightlight",
+        "rev": "b70a80de2ab6ce8c46f8375aa3a09680c8ee19aa",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cosmic-nightlight",
+        "ref": "v0.7.0",
+        "repo": "cosmic-ext-nightlight",
+        "type": "github"
+      }
+    },
     "disko": {
       "inputs": {
         "nixpkgs": [
@@ -252,6 +273,7 @@
     "root": {
       "inputs": {
         "bip39gen": "bip39gen",
+        "cosmic-ext-nightlight": "cosmic-ext-nightlight",
         "disko": "disko",
         "epicycle": "epicycle",
         "flake-parts": "flake-parts",

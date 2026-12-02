@@ -1,5 +1,18 @@
 # TODO
 
+## Drop cosmic-ext-nightlight once COSMIC has a night light
+
+COSMIC has no built-in night light, so `modules.desktop.cosmic` installs the
+third-party cosmic-ext-nightlight (flake input `cosmic-ext-nightlight`, built
+against our nixpkgs through `follows`). When COSMIC ships its own night light:
+
+- Remove `programs.cosmic-ext-nightlight` and the module import from
+  `modules/nixos/features/desktop/cosmic.nix`.
+- Remove the `cosmic-ext-nightlight` input from `flake.nix` and re-lock.
+- The module's polkit rule (wheel runs its helper as root without a password)
+  and the setuid pkexec wrapper it turns on go away with it; check whether
+  anything else still needs `security.polkit.enablePkexecWrapper`.
+
 ## Decide how Neovim is installed system-wide
 
 Every system needs an editor, so the base profile enables `modules.editor`
